@@ -87,6 +87,27 @@ const PROJECTS = [
       ]
     }
   },
+  {
+    index: '005',
+    title: 'Prompt Rubric Evaluator — LLM Prompt Versioning & Regression Tester',
+    stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / JUnit 5 / MockMvc',
+    tags: ['Java 17', 'Spring Boot', 'H2 SQL', 'Prompt Engineering', 'Generative AI'],
+    summary:
+      'Java + Spring Boot evaluation tool for versioning prompts (v1 vs v2), grading model outputs with a deterministic 100-point rubric (JSON format, required keywords, forbidden phrases, word limit), and catching per-case regressions—with a live interactive GitHub Pages demo.',
+    liveUrl: 'https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/',
+    repoUrl: 'https://github.com/kadaridhaman22/ai-document-intelligence',
+    caseStudy: {
+      problem:
+        'Tweaking a system prompt often fixes one output while silently breaking JSON formatting or constraints on other test cases.',
+      architecture:
+        'Built a Spring Boot 3.5 + JPA + H2 SQL backend (PromptTemplate, EvalCase, EvalRun, EvalResult) with a deterministic RubricScorer, optional Gemini API execution, and a static HTML/JS dashboard that runs in browser demo mode on GitHub Pages.',
+      highlights: [
+        'Deterministic 100-point rubric generating evidence-based justifications for every test case.',
+        'Side-by-side run comparison endpoint (/api/runs/compare) marking each case IMPROVED, REGRESSED, or UNCHANGED.',
+        '7 automated JUnit 5 & MockMvc unit and integration tests passing.'
+      ]
+    }
+  }
 ];
 
 const SKILLS = [
