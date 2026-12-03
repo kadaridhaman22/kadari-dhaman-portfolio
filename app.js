@@ -5,21 +5,21 @@ const PROJECTS = [
   {
     index: '001',
     title: 'Tiger Fitness — 24/7 AI Gym Reception & Leads CRM',
-    stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / Gemini API / Tailwind CSS',
+    stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / REST APIs / Tailwind CSS',
     tags: ['Java 17', 'Spring Boot', 'H2 SQL', 'Generative AI', 'Full-Stack'],
     summary:
-      'Dual-mode Java full-stack application with a bilingual (English & Telugu) AI receptionist, built-in 4-Day Beginner Training & Body Fat % guide, H2 SQL persistence, and automated JUnit 5 MockMvc tests—plus zero-backend GitHub Pages compatibility.',
+      'Dual-mode Java full-stack application for Tiger Fitness featuring a bilingual (English & Telugu) AI receptionist, built-in 4-Day Beginner Training & Body Fat % guide, read-only locked studio profile, H2 SQL persistence, and automated JUnit 5 MockMvc tests—with a classic textured UI on GitHub Pages.',
     liveUrl: 'https://kadaridhaman22.github.io/ai-booking-assistant/',
     repoUrl: 'https://github.com/kadaridhaman22/ai-booking-assistant',
     caseStudy: {
       problem:
-        'Local gyms miss after-hours walk-in leads and struggle to onboard beginners safely without manual front-desk follow-up.',
+        'Local gyms miss after-hours walk-in leads and struggle to onboard beginners safely without manual front-desk follow-up, while public demo links need tamper-proof studio branding.',
       architecture:
-        'Built a Spring Boot 3.5 REST backend (/api/gym, /api/leads, /api/training/beginner, /api/chat) backed by file-based H2 SQL and Spring Data JPA, paired with a high-contrast frontend that auto-detects static hosting on GitHub Pages.',
+        'Built a Spring Boot 3.5 REST backend (read-only /api/gym, /api/leads, /api/training/beginner, /api/chat) backed by file-based H2 SQL and Spring Data JPA, paired with a classic alabaster-and-emerald textured frontend that auto-detects static hosting on GitHub Pages.',
       highlights: [
         '6-field conversational booking flow (Name, Phone, Visit Type, Fitness Goal, Body Fat %, Slot) persisted straight to H2 SQL.',
         'Built-in 4-Day Beginner Workout Program & Body Fat % Zone Recommender in both English and Telugu.',
-        '4/4 JUnit 5 & MockMvc integration tests passing alongside live browser verification.'
+        'Tamper-proof locked studio profile (HTTP 405 on PUT /api/gym) and 4/4 JUnit 5 & MockMvc tests passing.'
       ]
     }
   },
