@@ -4,18 +4,18 @@
 const PROJECTS = [
   {
     index: '001',
-    title: 'Tiger Fitness — 24/7 AI Gym Reception & Leads CRM',
+    title: 'Tiger Fitness — Gym Reception & Lead Tracker',
     stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / REST APIs / Tailwind CSS',
     tags: ['Java 17', 'Spring Boot', 'H2 SQL', 'Generative AI', 'Full-Stack'],
     summary:
-      'Dual-mode Java full-stack application for Tiger Fitness featuring a bilingual (English & Telugu) AI receptionist, built-in 4-Day Beginner Training & Body Fat % guide, read-only locked studio profile, H2 SQL persistence, and automated JUnit 5 MockMvc tests—with a classic textured UI on GitHub Pages.',
+      'Gym enquiry app with an English/Telugu chat assistant, booking flow, beginner workout guide and lead dashboard. The Java backend stores enquiries in H2; the GitHub Pages demo uses browser storage.',
     liveUrl: 'https://kadaridhaman22.github.io/ai-booking-assistant/',
     repoUrl: 'https://github.com/kadaridhaman22/ai-booking-assistant',
     caseStudy: {
       problem:
-        'Local gyms miss after-hours walk-in leads and struggle to onboard beginners safely without manual front-desk follow-up, while public demo links need tamper-proof studio branding.',
+        'Gym staff need a simple way to answer common questions and keep track of trial visits and new enquiries.',
       architecture:
-        'Built a Spring Boot 3.5 REST backend (read-only /api/gym, /api/leads, /api/training/beginner, /api/chat) backed by file-based H2 SQL and Spring Data JPA, paired with a classic alabaster-and-emerald textured frontend that auto-detects static hosting on GitHub Pages.',
+        'Built a Spring Boot REST API with Spring Data JPA and H2, plus a JavaScript frontend that can run against the API or in static demo mode.',
       highlights: [
         '6-field conversational booking flow (Name, Phone, Visit Type, Fitness Goal, Body Fat %, Slot) persisted straight to H2 SQL.',
         'Built-in 4-Day Beginner Workout Program & Body Fat % Zone Recommender in both English and Telugu.',
@@ -66,18 +66,18 @@ const PROJECTS = [
 
   {
     index: '004',
-    title: 'CareerFlow — Student Career Readiness & Job Matching',
+    title: 'CareerFlow — Student Career Profile & Job Matching',
     stack: 'Java 17 / Spring Boot 3.5 / React 18 / PostgreSQL / Docker',
     tags: ['Java 17', 'Spring Boot', 'React', 'PostgreSQL', 'Resume Analysis', 'Full-Stack'],
     summary:
-      'Student-focused career guidance application with profile management, PDF/DOC/DOCX resume text extraction, explainable rule-based readiness scoring, and skill-based job recommendations. Includes PostgreSQL migrations, Docker setup, and automated CI verification.',
+      'Student dashboard for profile details, resume upload, readiness scoring and skill-based job recommendations. Built with Spring Boot and React, with H2 for local use and PostgreSQL/Flyway for production.',
     liveUrl: 'https://campus-placement-management-nam4.onrender.com/',
     repoUrl: 'https://github.com/kadaridhaman22/campus-placement-management',
     caseStudy: {
       problem:
-        'Students often struggle to understand which parts of their profile and resume need improvement, and generic job listings do not explain how closely a role matches their demonstrated skills.',
+        'Students need clear feedback on their profiles and an explanation of how their skills compare with job requirements.',
       architecture:
-        'Built a layered Java 17 and Spring Boot REST backend with Spring Data JPA, resume text extraction using Apache Tika, a transparent scoring service, and skill-overlap job recommendations. A React 18 and Vite dashboard consumes the API. H2 supports local development, while PostgreSQL with Flyway migrations is verified in CI; Docker packages the backend and frontend.',
+        'Built a Java and Spring Boot API with JPA, Apache Tika resume extraction, readiness scoring and job matching services. The React/Vite frontend uses H2 locally and PostgreSQL with Flyway for production.',
       highlights: [
         'Accepts PDF, DOCX and DOC resumes up to 5 MB and extracts text for structured review.',
         'Calculates a transparent 100-point readiness score across skills, academics, projects, experience, resume quality and certifications.',
@@ -89,18 +89,18 @@ const PROJECTS = [
   },
   {
     index: '005',
-    title: 'AI Prompt Rubric Evaluator — LLM Prompt Versioning & Regression Tester',
+    title: 'AI Prompt Rubric Evaluator',
     stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / JUnit 5 / MockMvc',
     tags: ['Java 17', 'Spring Boot', 'H2 SQL', 'Prompt Engineering', 'Generative AI'],
     summary:
-      'Java + Spring Boot evaluation tool for versioning prompts (v1 vs v2), grading model outputs with a deterministic 100-point rubric (JSON format, required keywords, forbidden phrases, word limit), and catching per-case regressions—with a live interactive GitHub Pages demo.',
+      'Java and Spring Boot tool for saving prompt versions, scoring model outputs against a fixed rubric and comparing evaluation runs to spot regressions.',
     liveUrl: 'https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/',
     repoUrl: 'https://github.com/kadaridhaman22/ai-prompt-rubric-evaluator',
     caseStudy: {
       problem:
-        'Tweaking a system prompt often fixes one output while silently breaking JSON formatting or constraints on other test cases.',
+        'A prompt change can improve one response and break another. This tool makes those changes easier to compare.',
       architecture:
-        'Built a Spring Boot 3.5 + JPA + H2 SQL backend (PromptTemplate, EvalCase, EvalRun, EvalResult) with a deterministic RubricScorer, optional Gemini API execution, and a static HTML/JS dashboard that runs in browser demo mode on GitHub Pages.',
+        'Built a Spring Boot API with JPA and H2, a deterministic scoring service and a static HTML/JavaScript interface. Gemini can be enabled with an API key; an offline simulator is available by default.',
       highlights: [
         'Deterministic 100-point rubric generating evidence-based justifications for every test case.',
         'Side-by-side run comparison endpoint (/api/runs/compare) marking each case IMPROVED, REGRESSED, or UNCHANGED.',
@@ -133,19 +133,20 @@ const PROJECTS = [
 
 const SKILLS = [
   { name: 'Java 17 & OOP', category: 'Java & Backend', level: 'Core', usedIn: 'Tiger Fitness, DSA' },
-  { name: 'Spring Boot 3.5', category: 'Java & Backend', level: 'Proficient', usedIn: 'REST APIs, CRM' },
-  { name: 'Spring Data JPA & H2 SQL', category: 'Java & Backend', level: 'Proficient', usedIn: 'Tiger Fitness DB' },
+  { name: 'Spring Boot 3.5', category: 'Java & Backend', level: 'Project use', usedIn: 'CareerFlow, Tiger Fitness' },
+  { name: 'Spring Data JPA & H2 SQL', category: 'Java & Backend', level: 'Project use', usedIn: 'CareerFlow, Tiger Fitness' },
   { name: 'Python', category: 'AI & Prompting', level: 'Certified', usedIn: 'Python Essentials 1 & 2' },
   { name: 'LLM Prompt Engineering', category: 'AI & Prompting', level: 'Experience', usedIn: 'Ethara AI, Gemini API' },
-  { name: 'Generative AI (Gemini API)', category: 'AI & Prompting', level: 'Proficient', usedIn: 'AI Receptionist' },
+  { name: 'Generative AI (Gemini API)', category: 'AI & Prompting', level: 'Project use', usedIn: 'AI-assisted app features' },
   { name: 'Data Structures & Algorithms', category: 'Java & Backend', level: 'Core', usedIn: 'B.Tech CSE' },
-  { name: 'HTML5, CSS3 & Tailwind CSS', category: 'Frontend & Web', level: 'Proficient', usedIn: 'Portfolio, Web Apps' },
-  { name: 'JavaScript (ES6+)', category: 'Frontend & Web', level: 'Proficient', usedIn: 'Dual-Mode Client' },
-  { name: 'JUnit 5 & MockMvc', category: 'Cloud & DevTools', level: 'Proficient', usedIn: 'API Integration Tests' },
+  { name: 'HTML5, CSS3 & Tailwind CSS', category: 'Frontend & Web', level: 'Project use', usedIn: 'Portfolio, web apps' },
+  { name: 'JavaScript (ES6+)', category: 'Frontend & Web', level: 'Project use', usedIn: 'Portfolio, web apps' },
+  { name: 'React & TypeScript', category: 'Frontend & Web', level: 'Project use', usedIn: 'CareerFlow, Business Inventory' },
+  { name: 'JUnit 5 & MockMvc', category: 'Cloud & DevTools', level: 'Project use', usedIn: 'Java API tests' },
   { name: 'AWS Academy (Cloud & Web)', category: 'Cloud & DevTools', level: 'Certified', usedIn: '3 AWS Badges' },
   { name: 'Oracle Cloud (OCI)', category: 'Cloud & DevTools', level: 'Certified', usedIn: 'Cloud Fundamentals' },
-  { name: 'Git, GitHub & Pages', category: 'Cloud & DevTools', level: 'Proficient', usedIn: 'CI & Live Demos' },
-  { name: 'Maven Build Tool', category: 'Cloud & DevTools', level: 'Proficient', usedIn: 'Java Full-Stack' }
+  { name: 'Git, GitHub & Pages', category: 'Cloud & DevTools', level: 'Project use', usedIn: 'Source control, deployments' },
+  { name: 'Maven Build Tool', category: 'Cloud & DevTools', level: 'Project use', usedIn: 'Java projects' }
 ];
 
 let activeProjectTag = 'All';
