@@ -25,13 +25,13 @@ const PROJECTS = [
   },
   {
     index: '002',
-    title: 'LLM Output Evaluation & Prompt Pipeline',
+    title: 'LLM Evaluation — Ethara AI',
     stack: 'Python / Prompt Engineering / LLM Evaluation / Rubric Design',
     tags: ['Generative AI', 'Prompt Engineering', 'Python'],
     summary:
-      'Structured evaluation workflow built during LLM Prompt Engineer engagement at Ethara AI (Multimango Platform) to benchmark AI-generated imagery for visual realism and produce evidence-based annotation justifications.',
+      'Evaluated AI-generated images during my LLM Prompt Engineer engagement at Ethara AI, checking visual realism, prompt adherence and image artefacts.',
     liveUrl: '',
-    repoUrl: 'https://github.com/kadaridhaman22',
+    repoUrl: '',
     caseStudy: {
       problem:
         'AI-generated media evaluation pipelines frequently suffer from inconsistent reviewer rationales and ambiguous prompt criteria.',
@@ -49,7 +49,7 @@ const PROJECTS = [
     stack: 'Java / Full-Stack Web / Relational Database / System Design',
     tags: ['Full-Stack', 'Java 17', 'SQL'],
     summary:
-      'End-to-end internship & contract engagement contributing across frontend interfaces, backend business logic, and relational data workflows for an Enterprise Resource Planning web application.',
+      'Contributed to frontend and backend workflows for an Enterprise Resource Planning application, including business logic and relational data handling.',
     liveUrl: '',
     repoUrl: 'https://github.com/kadaridhaman22',
     caseStudy: {
@@ -105,6 +105,27 @@ const PROJECTS = [
         'Deterministic 100-point rubric generating evidence-based justifications for every test case.',
         'Side-by-side run comparison endpoint (/api/runs/compare) marking each case IMPROVED, REGRESSED, or UNCHANGED.',
         '7 automated JUnit 5 & MockMvc unit and integration tests passing.'
+      ]
+    }
+  },
+  {
+    index: '006',
+    title: 'Business Inventory System',
+    stack: 'React / TypeScript / Vite / Axios',
+    tags: ['React', 'TypeScript', 'Frontend', 'Full-Stack'],
+    summary:
+      'React and TypeScript interface for product, customer and sales workflows, with dashboard summaries and API integration through Axios.',
+    liveUrl: '',
+    repoUrl: 'https://github.com/kadaridhaman22/Business-Inventory-System',
+    caseStudy: {
+      problem:
+        'Small inventory workflows need a clear way to review products, track stock and record sales.',
+      architecture:
+        'Built a React and TypeScript frontend with route-based pages for login, dashboard, products and sales. Axios handles requests to a separately hosted API, with sample data available for selected views.',
+      highlights: [
+        'Dashboard for inventory and sales summaries.',
+        'Product and customer views with sales entry.',
+        'API calls separated into a small Axios client and feature-specific modules.'
       ]
     }
   }
@@ -224,7 +245,7 @@ function renderProjects() {
 
           <div class="flex flex-wrap items-center gap-3 shrink-0">
             ${proj.liveUrl ? `<a href="${proj.liveUrl}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-cream hover:bg-burnt text-obsidian font-mono text-xs font-bold uppercase tracking-wider transition">View Project ↗</a>` : ''}
-            <a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-cream/25 hover:border-burnt hover:text-burnt text-cream font-mono text-xs font-bold uppercase tracking-wider transition">GitHub ↗</a>
+            ${proj.repoUrl ? `<a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full border border-cream/25 hover:border-burnt hover:text-burnt text-cream font-mono text-xs font-bold uppercase tracking-wider transition">GitHub ↗</a>` : ''}
             <button type="button" data-case-index="${proj.index}" class="open-case-btn px-5 py-2.5 rounded-full bg-burnt/15 hover:bg-burnt text-burnt hover:text-obsidian border border-burnt/40 font-mono text-xs font-bold uppercase tracking-wider transition cursor-pointer">Case Study →</button>
           </div>
         </div>
@@ -275,7 +296,7 @@ function openCaseStudy(proj) {
   const links = document.getElementById('case-links');
   links.innerHTML = `
     ${proj.liveUrl ? `<a href="${proj.liveUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-burnt text-obsidian font-mono text-xs font-bold uppercase tracking-wider">Live Demo ↗</a>` : ''}
-    <a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-cream/25 hover:border-burnt text-cream font-mono text-xs font-bold uppercase tracking-wider">GitHub Repository ↗</a>
+    ${proj.repoUrl ? `<a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-cream/25 hover:border-burnt text-cream font-mono text-xs font-bold uppercase tracking-wider">GitHub Repository ↗</a>` : ''}
   `;
 
   caseModal.classList.remove('hidden');
