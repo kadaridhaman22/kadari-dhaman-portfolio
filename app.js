@@ -62,7 +62,31 @@ const PROJECTS = [
         'Applied clean OOP design and modular full-stack development practices.'
       ]
     }
-  }
+  },
+
+  {
+    index: '004',
+    title: 'CareerFlow — Student Career Readiness & Job Matching',
+    stack: 'Java 17 / Spring Boot 3.5 / React 18 / PostgreSQL / Docker',
+    tags: ['Java 17', 'Spring Boot', 'React', 'PostgreSQL', 'Resume Analysis', 'Full-Stack'],
+    summary:
+      'Student-focused career guidance application with profile management, PDF/DOC/DOCX resume text extraction, explainable readiness scoring, and skill-based job recommendations. Includes an optional Gemini analysis endpoint with deterministic fallback, PostgreSQL migrations, Docker setup, and automated CI verification.',
+    liveUrl: '',
+    repoUrl: 'https://github.com/kadaridhaman22/campus-placement-management',
+    caseStudy: {
+      problem:
+        'Students often struggle to understand which parts of their profile and resume need improvement, and generic job listings do not explain how closely a role matches their demonstrated skills.',
+      architecture:
+        'Built a layered Java 17 and Spring Boot REST backend with Spring Data JPA, resume text extraction using Apache Tika, a transparent scoring service, and skill-overlap job recommendations. A React 18 and Vite dashboard consumes the API. H2 supports local development, while PostgreSQL with Flyway migrations is verified in CI; Docker packages the backend and frontend.',
+      highlights: [
+        'Accepts PDF, DOCX and DOC resumes up to 5 MB and extracts text for structured review.',
+        'Calculates a transparent 100-point readiness score across skills, academics, projects, experience, resume quality and certifications.',
+        'Ranks sample job opportunities by skill overlap and explains matched skills and skill gaps.',
+        'Provides optional Gemini-assisted resume analysis with deterministic fallback when the provider is not configured or unavailable.',
+        'GitHub Actions verifies backend tests, PostgreSQL migrations/schema validation, frontend production build and both Docker image builds.'
+      ]
+    }
+  },
 ];
 
 const SKILLS = [
@@ -133,7 +157,7 @@ document.querySelectorAll('.menu-link').forEach(link => link.addEventListener('c
 // 3. PROJECTS & CASE STUDY MODAL
 // =============================================================================
 function renderProjectFilters() {
-  const tags = ['All', 'Java 17', 'Spring Boot', 'H2 SQL', 'Generative AI', 'Full-Stack', 'Prompt Engineering', 'Python'];
+  const tags = ['All', 'Java 17', 'Spring Boot', 'H2 SQL', 'PostgreSQL', 'React', 'Resume Analysis', 'Generative AI', 'Full-Stack', 'Prompt Engineering', 'Python'];
   const container = document.getElementById('project-filters');
   container.innerHTML = '';
 
