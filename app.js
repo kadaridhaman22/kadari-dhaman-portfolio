@@ -114,14 +114,14 @@ const PROJECTS = [
     stack: 'React / TypeScript / Vite / Axios',
     tags: ['React', 'TypeScript', 'Frontend', 'Full-Stack'],
     summary:
-      'React and TypeScript interface for inventory, product and sales dashboards, with API integration through Axios.',
+      'React and TypeScript interface for inventory, product, customer and sales views, with API integration through Axios.',
     liveUrl: '',
     repoUrl: 'https://github.com/kadaridhaman22/Business-Inventory-System',
     caseStudy: {
       problem:
         'Inventory teams need a clear way to review products, monitor stock and check sales performance.',
       architecture:
-        'Built a React and TypeScript frontend with login, dashboard, products and sales views. Axios connects to a separately hosted API, with sample data used when requests fail.',
+        'Built a React and TypeScript frontend with login, dashboard, products, sales and customer views. Axios connects to a separately hosted API; customer records use local sample data.',
       highlights: [
         'Dashboard for inventory and sales summaries.',
         'Product and customer views with sales entry.',
