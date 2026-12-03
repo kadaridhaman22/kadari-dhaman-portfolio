@@ -89,13 +89,13 @@ const PROJECTS = [
   },
   {
     index: '005',
-    title: 'Prompt Rubric Evaluator — LLM Prompt Versioning & Regression Tester',
+    title: 'AI Prompt Rubric Evaluator — LLM Prompt Versioning & Regression Tester',
     stack: 'Java 17 / Spring Boot 3.5 / H2 SQL / JUnit 5 / MockMvc',
     tags: ['Java 17', 'Spring Boot', 'H2 SQL', 'Prompt Engineering', 'Generative AI'],
     summary:
       'Java + Spring Boot evaluation tool for versioning prompts (v1 vs v2), grading model outputs with a deterministic 100-point rubric (JSON format, required keywords, forbidden phrases, word limit), and catching per-case regressions—with a live interactive GitHub Pages demo.',
     liveUrl: 'https://kadaridhaman22.github.io/kadari-dhaman-portfolio/prompt-rubric-evaluator/',
-    repoUrl: 'https://github.com/kadaridhaman22/ai-document-intelligence',
+    repoUrl: 'https://github.com/kadaridhaman22/ai-prompt-rubric-evaluator',
     caseStudy: {
       problem:
         'Tweaking a system prompt often fixes one output while silently breaking JSON formatting or constraints on other test cases.',
