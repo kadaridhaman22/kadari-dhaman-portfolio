@@ -71,7 +71,7 @@ const PROJECTS = [
     tags: ['Java 17', 'Spring Boot', 'React', 'PostgreSQL', 'Resume Analysis', 'Full-Stack'],
     summary:
       'Student-focused career guidance application with profile management, PDF/DOC/DOCX resume text extraction, explainable readiness scoring, and skill-based job recommendations. Includes an optional Gemini analysis endpoint with deterministic fallback, PostgreSQL migrations, Docker setup, and automated CI verification.',
-    liveUrl: '',
+    liveUrl: 'https://github.com/kadaridhaman22/campus-placement-management',
     repoUrl: 'https://github.com/kadaridhaman22/campus-placement-management',
     caseStudy: {
       problem:
