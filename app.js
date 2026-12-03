@@ -51,7 +51,7 @@ const PROJECTS = [
     summary:
       'Contributed to frontend and backend workflows for an Enterprise Resource Planning application, including business logic and relational data handling.',
     liveUrl: '',
-    repoUrl: 'https://github.com/kadaridhaman22',
+    repoUrl: '',
     caseStudy: {
       problem:
         'Enterprise operations needed unified full-stack workflows connecting client records and backend processing modules.',
