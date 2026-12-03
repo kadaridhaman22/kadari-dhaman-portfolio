@@ -1,13 +1,25 @@
-# Kadari Dhaman — Developer Portfolio
+# Dhaman Kadari — Portfolio
 
-Editorial developer portfolio for **Kadari Dhaman** (Java Full-Stack Developer & AI Prompt Specialist), built with HTML5, Tailwind CSS, and vanilla JavaScript in a **Warm Obsidian, Burnt Orange & Cream** aesthetic.
+A responsive personal portfolio built with HTML, CSS, Tailwind CSS and vanilla JavaScript.
 
-## Sections & Features
-- Animated preloader (`000`–`100`) & full-screen editorial overlay menu
-- Hero section with vertical social rail (`GitHub`, `LinkedIn`, `Credly`, `Email`) and rotating CTA badge
-- **Background & Data:** Education, Experience (`Ethara AI`, `ERP Solution`), Certifications, and Campus Leadership
-- **Selected Works:** Filterable project cards with interactive **Case Study** modals
-- **Technical Stack:** Category tabs + expandable `"Unlock All Skills"` view
-- **Philosophy & Marquees:** Infinite horizontal tech marquees + verified impact metrics
-- **Résumé:** Direct PDF download + inline PDF preview (`./assets/Kadari_Dhaman_Resume.pdf`)
-- **Contact:** Minimalist underline form routing directly to `kadaridhaman22@gmail.com`
+## Sections
+
+- Introduction and background
+- Education, experience and leadership
+- Selected software projects with technology filters
+- Skills grouped by category
+- Project case-study modals
+- Resume download and preview
+- Contact form that opens the visitor's email client
+
+## Run locally
+
+Clone the repository and open `index.html` in a browser. The page loads Tailwind CSS and Google Fonts from their CDNs, so an internet connection is needed for those assets.
+
+## Deployment
+
+The site is published with GitHub Pages:
+
+https://kadaridhaman22.github.io/kadari-dhaman-portfolio/
+
+The resume PDF is stored at `assets/Kadari_Dhaman_Resume.pdf`.
