@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kadari Dhaman — Java Full-Stack Developer, AI Prompt Engineer &amp; Technical Mentor. Portfolio showcasing Spring Boot systems, Generative AI projects, and certifications." />
+  <title>Kadari Dhaman — Java Full-Stack Engineer &amp; AI Prompt Specialist</title>
+
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Syne, Playfair Display, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-obsidian text-cream antialiased selection:bg-burnt selection:text-obsidian overflow-x-hidden">
+
+  <!-- ========================================================= -->
+  <!-- 1. EDITORIAL PRELOADER OVERLAY                            -->
+  <!-- ========================================================= -->
+  <div id="preloader" class="fixed inset-0 z-50 bg-obsidian text-cream flex flex-col justify-between p-6 sm:p-10 transition-all duration-700">
+    <div class="flex items-center justify-between text-xs font-mono uppercase tracking-[0.25em] text-cream/60">
+      <span>PORTFOLIO / 2026</span>
+      <button id="skip-preloader-btn" type="button" class="hover:text-burnt transition cursor-pointer">SKIP →</button>
+    </div>
+
+    <div class="space-y-3">
+      <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt">KADARI DHAMAN ®</p>
+      <h2 class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold uppercase tracking-tight leading-none">
+        JAVA FULL-STACK<br />
+        <span class="font-serif italic font-medium text-burnt lowercase tracking-normal">&amp; ai engineering</span>
+      </h2>
+    </div>
+
+    <div class="flex items-end justify-between border-t border-cream/15 pt-5">
+      <span class="text-xs font-mono uppercase tracking-[0.25em] text-cream/50">WARANGAL • INDIA</span>
+      <span id="preloader-counter" class="font-mono text-4xl sm:text-6xl font-bold text-burnt tabular-nums">000</span>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 2. PERSISTENT TOP BAR & FULL-SCREEN OVERLAY MENU          -->
+  <!-- ========================================================= -->
+  <header class="fixed top-0 inset-x-0 z-40 px-4 sm:px-8 py-4 flex items-center justify-between pointer-events-none">
+    <a href="#hero" class="pointer-events-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-obsidian/80 backdrop-blur-md border border-cream/15 text-xs font-display font-extrabold tracking-wider text-cream hover:border-burnt transition">
+      <span>DHAMAN</span><span class="text-burnt">®</span>
+    </a>
+
+    <div class="pointer-events-auto hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian/80 backdrop-blur-md border border-cream/15 text-[11px] font-mono uppercase tracking-[0.2em] text-cream/90">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span>Available for Work</span>
+    </div>
+
+    <button
+      id="menu-open-btn"
+      type="button"
+      aria-label="Open navigation menu"
+      class="pointer-events-auto w-11 h-11 rounded-full bg-burnt hover:bg-burnt-light text-obsidian flex items-center justify-center shadow-lg transition transform hover:scale-105 cursor-pointer"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" d="M4 8h16M4 16h16" />
+      </svg>
+    </button>
+  </header>
+
+  <!-- Full-Screen Overlay Menu -->
+  <div id="overlay-menu" class="fixed inset-0 z-50 bg-obsidian text-cream hidden flex-col justify-between p-6 sm:p-10 transition-opacity duration-300" role="dialog" aria-modal="true" aria-label="Site navigation">
+    <div class="flex items-center justify-between">
+      <span class="font-display font-extrabold text-sm tracking-wider">DHAMAN<span class="text-burnt">®</span></span>
+      <button id="menu-close-btn" type="button" aria-label="Close navigation menu" class="w-11 h-11 rounded-full border border-cream/25 hover:border-burnt hover:text-burnt flex items-center justify-center transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="my-auto max-w-4xl w-full mx-auto divide-y divide-cream/15">
+      <a href="#about" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">About</span>
+        <span class="font-mono text-xs text-burnt">01</span>
+      </a>
+      <a href="#work" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">Work</span>
+        <span class="font-mono text-xs text-burnt">02</span>
+      </a>
+      <a href="#skills" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">Skills</span>
+        <span class="font-mono text-xs text-burnt">03</span>
+      </a>
+      <a href="#philosophy" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">Philosophy</span>
+        <span class="font-mono text-xs text-burnt">04</span>
+      </a>
+      <a href="#resume" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">Resume</span>
+        <span class="font-mono text-xs text-burnt">05</span>
+      </a>
+      <a href="#contact" class="menu-link group flex items-center justify-between py-3.5 sm:py-4 hover:text-burnt transition">
+        <span class="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight group-hover:translate-x-2 transition-transform">Contact</span>
+        <span class="font-mono text-xs text-burnt">06</span>
+      </a>
+    </nav>
+
+    <div class="flex flex-wrap items-center justify-between gap-4 border-t border-cream/15 pt-5 text-xs font-mono uppercase tracking-[0.2em]">
+      <span class="text-cream/50">Socials</span>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="https://github.com/kadaridhaman22" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/kadari-dhaman-7b7878313/" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">LinkedIn ↗</a>
+        <a href="https://www.credly.com/users/kadari-dhaman" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">Credly ↗</a>
+        <a href="./assets/Kadari_Dhaman_Resume.pdf" download class="hover:text-burnt transition">Resume PDF ↓</a>
+        <a href="mailto:kadaridhaman22@gmail.com" class="hover:text-burnt transition">Email ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 3. HERO SECTION (WARM OBSIDIAN)                           -->
+  <!-- ========================================================= -->
+  <section id="hero" class="relative min-h-screen bg-obsidian text-cream flex flex-col justify-between px-5 sm:px-10 pt-24 pb-10 overflow-hidden">
+    <!-- Subtle Warm Glow -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-burnt/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-10 -left-24 w-80 h-80 rounded-full bg-burnt/10 blur-3xl"></div>
+
+    <div class="max-w-[1440px] w-full mx-auto my-auto relative z-10 pr-0 md:pr-14">
+      <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt mb-4">
+        KADARI DHAMAN — SOFTWARE ENGINEER &amp; AI PROMPT SPECIALIST
+      </p>
+
+      <h1 class="font-display text-5xl sm:text-7xl md:text-8xl lg:text-[7.2rem] font-extrabold uppercase tracking-tight leading-[0.88] text-cream">
+        BUILD <span class="font-serif italic font-semibold text-burnt lowercase tracking-normal">&amp;</span><br />
+        MENTOR
+      </h1>
+
+      <div class="h-px w-full bg-cream/20 my-7 sm:my-9"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end">
+        <div class="md:col-span-8">
+          <p class="text-sm sm:text-base md:text-lg uppercase tracking-[0.06em] font-medium text-cream/85 leading-relaxed max-w-3xl">
+            ENGINEERING <span class="text-burnt font-semibold">JAVA FULL-STACK SYSTEMS</span>, REST APIS &amp; GENERATIVE AI WORKFLOWS — COMBINING SPRING BOOT ARCHITECTURE WITH CLEAR TECHNICAL MENTORSHIP.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex md:justify-end items-center gap-4">
+          <a href="#work" class="px-5 py-3 rounded-full bg-burnt hover:bg-burnt-light text-obsidian text-xs font-mono font-bold uppercase tracking-[0.18em] transition">
+            Explore Works ↓
+          </a>
+          <!-- Rotating Circular CTA Badge -->
+          <a href="#contact" aria-label="Jump to contact section" class="relative w-24 h-24 shrink-0 flex items-center justify-center group">
+            <svg class="w-24 h-24 spin-slow text-cream/80 group-hover:text-burnt transition" viewBox="0 0 100 100" aria-hidden="true">
+              <defs>
+                <path id="circlePath" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+              </defs>
+              <text fill="currentColor" font-size="8.6" font-family="JetBrains Mono, monospace" font-weight="700" letter-spacing="2.4">
+                <textPath href="#circlePath">GET IN TOUCH • GET IN TOUCH • </textPath>
+              </text>
+            </svg>
+            <span class="absolute w-9 h-9 rounded-full bg-cream text-obsidian group-hover:bg-burnt flex items-center justify-center text-sm font-bold transition">↘</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vertical Social Rail (Desktop) -->
+    <div class="hidden md:flex flex-col items-center gap-6 absolute right-6 top-1/2 -translate-y-1/2 z-20 text-[10px] font-mono uppercase tracking-[0.28em] text-cream/60">
+      <a href="https://github.com/kadaridhaman22" target="_blank" rel="noopener noreferrer" class="vertical-rl hover:text-burnt transition">GITHUB</a>
+      <a href="https://www.linkedin.com/in/kadari-dhaman-7b7878313/" target="_blank" rel="noopener noreferrer" class="vertical-rl hover:text-burnt transition">LINKEDIN</a>
+      <a href="https://www.credly.com/users/kadari-dhaman" target="_blank" rel="noopener noreferrer" class="vertical-rl hover:text-burnt transition">CREDLY</a>
+      <a href="mailto:kadaridhaman22@gmail.com" class="vertical-rl hover:text-burnt transition">EMAIL</a>
+    </div>
+
+    <div class="max-w-[1440px] w-full mx-auto flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.25em] text-cream/50 pt-6 border-t border-cream/10">
+      <span>SCROLL TO EXPLORE</span>
+      <span>B.TECH CSE • 2026</span>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 4. BACKGROUND & DATA (#about) — WARM CREAM CONTRAST       -->
+  <!-- ========================================================= -->
+  <section id="about" class="bg-cream text-ink py-20 sm:py-28 px-5 sm:px-10 border-t border-ink/10">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-10 border-b border-ink/15">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-2">01 / BACKGROUND &amp; DATA</p>
+          <h2 class="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-none">
+            Foundation <span class="font-serif italic font-medium lowercase text-burnt">&amp;</span> Track Record
+          </h2>
+        </div>
+        <p class="text-sm text-ink/70 max-w-md">
+          Computer Science &amp; Engineering graduate combining backend Java systems, AI prompt evaluation, and campus leadership.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-12">
+        <!-- 01. Education -->
+        <div class="md:col-span-6 p-6 sm:p-8 rounded-2xl bg-sand border border-ink/15">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-burnt">01. Education</span>
+            <span class="font-mono text-xs text-ink/50">2020 – 2026</span>
+          </div>
+          <div class="space-y-5">
+            <div>
+              <h3 class="font-display font-bold text-lg text-ink">B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="text-sm text-ink/75">SR University, Warangal • 2023 – 2026</p>
+              <p class="text-xs font-mono text-burnt font-semibold mt-1">CGPA: 7.2/10 • Top 10 in Class • Perfect SGPA in Final-Year Semesters</p>
+            </div>
+            <div class="pt-4 border-t border-ink/10">
+              <h4 class="font-semibold text-sm text-ink">Diploma, Electrical &amp; Electronics Engineering</h4>
+              <p class="text-xs text-ink/70">SVS Group of Institutions • 2020 – 2023</p>
+            </div>
+            <div class="pt-4 border-t border-ink/10 flex items-center justify-between">
+              <div>
+                <h4 class="font-semibold text-sm text-ink">SSC • Vaagdevi High School (CISCE)</h4>
+                <p class="text-xs text-ink/70">2020</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-ink text-cream text-xs font-mono font-bold">100%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02. Experience -->
+        <div class="md:col-span-6 p-6 sm:p-8 rounded-2xl bg-sand border border-ink/15">
+          <div class="flex items-center justify-between mb-5">
+            <span class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-burnt">02. Experience</span>
+            <span class="font-mono text-xs text-ink/50">AI &amp; Full-Stack</span>
+          </div>
+          <div class="space-y-5">
+            <div>
+              <div class="flex items-baseline justify-between gap-2 flex-wrap">
+                <h3 class="font-display font-bold text-lg text-ink">LLM Prompt Engineer</h3>
+                <span class="font-mono text-xs text-ink/60">Jan 2026 – May 2026</span>
+              </div>
+              <p class="text-xs font-semibold text-burnt mb-2">Ethara AI (Multimango Platform)</p>
+              <ul class="text-sm text-ink/80 space-y-1.5 list-disc pl-4">
+                <li>Evaluated AI-generated outputs with LLMs, comparing realism and writing evidence-based technical justifications.</li>
+                <li>Applied prompt engineering to improve annotation consistency and clarity across the review pipeline.</li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-ink/10">
+              <div class="flex items-baseline justify-between gap-2 flex-wrap">
+                <h3 class="font-display font-bold text-base text-ink">Full Stack Developer (Intern / Contract)</h3>
+                <span class="font-mono text-xs text-ink/60">ERP Solution</span>
+              </div>
+              <ul class="text-sm text-ink/80 space-y-1.5 list-disc pl-4 mt-1.5">
+                <li>Built frontend and backend components for an Enterprise Resource Planning (ERP) solution.</li>
+                <li>Collaborated on system design and database-backed full-stack workflows.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03. Certifications -->
+        <div class="md:col-span-6 p-6 sm:p-8 rounded-2xl bg-white border border-ink/15">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-burnt">03. Certifications</span>
+            <a href="https://www.credly.com/users/kadari-dhaman" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-ink hover:text-burnt underline">Verify on Credly ↗</a>
+          </div>
+          <ul class="space-y-2.5 text-sm text-ink/85">
+            <li class="flex items-start gap-2"><span class="text-burnt font-bold">◆</span><span><strong>AWS Academy:</strong> Cloud Foundations, Cloud Data Pipeline Builder, Web Application Builder</span></li>
+            <li class="flex items-start gap-2"><span class="text-burnt font-bold">◆</span><span><strong>Python Institute / Cisco:</strong> Python Essentials 1 &amp; Python Essentials 2</span></li>
+            <li class="flex items-start gap-2"><span class="text-burnt font-bold">◆</span><span><strong>Cloud &amp; Industry:</strong> Oracle Cloud Infrastructure (OCI), Coursera &amp; Corizo Technical Certifications</span></li>
+          </ul>
+        </div>
+
+        <!-- 04. Focus & Leadership -->
+        <div class="md:col-span-6 p-6 sm:p-8 rounded-2xl bg-white border border-ink/15">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-mono text-xs font-bold uppercase tracking-[0.2em] text-burnt">04. Focus &amp; Leadership</span>
+            <span class="font-mono text-xs text-ink/50">Mentorship</span>
+          </div>
+          <div class="space-y-3 text-sm text-ink/85">
+            <p><strong class="text-ink">Technical Focus:</strong> Java 17 + Spring Boot APIs, SQL/JPA persistence, Generative AI integration, and beginner-friendly technical instruction.</p>
+            <p><strong class="text-ink">Hackathon Manager:</strong> Coordinated logistics and mentored student engineering teams, including a <strong>Space Apps India</strong> hackathon.</p>
+            <p><strong class="text-ink">Under Secretary General (Culturals):</strong> Led planning and team execution for university cultural events.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 5. SELECTED WORKS (#work) — WARM OBSIDIAN                 -->
+  <!-- ========================================================= -->
+  <section id="work" class="bg-obsidian text-cream py-20 sm:py-28 px-5 sm:px-10">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-cream/15">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-2">02 / SELECTED WORKS</p>
+          <h2 class="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-none">
+            Built <span class="font-serif italic font-medium lowercase text-burnt">&amp;</span> Shipped
+          </h2>
+        </div>
+
+        <!-- Process Diagram -->
+        <div class="flex items-center gap-2 sm:gap-3 flex-wrap text-[11px] font-mono uppercase tracking-widest">
+          <span class="px-3 py-1.5 rounded-full border border-cream/20 text-cream/80">01 Analyze</span>
+          <span class="text-burnt">→</span>
+          <span class="px-3 py-1.5 rounded-full border border-cream/20 text-cream/80">02 Architect</span>
+          <span class="text-burnt">→</span>
+          <span class="px-3 py-1.5 rounded-full border border-burnt/60 bg-burnt/15 text-burnt font-bold">03 Build</span>
+          <span class="text-burnt">→</span>
+          <span class="px-3 py-1.5 rounded-full border border-cream/20 text-cream/80">04 Mentor</span>
+        </div>
+      </div>
+
+      <!-- Technology Filters -->
+      <div class="flex items-center gap-2 flex-wrap py-7" id="project-filters" role="group" aria-label="Filter projects by technology">
+        <!-- Injected by JS -->
+      </div>
+
+      <!-- Stacked Project Cards -->
+      <div class="space-y-8" id="projects-container">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 6. TECHNICAL STACK (#skills) — WARM OBSIDIAN              -->
+  <!-- ========================================================= -->
+  <section id="skills" class="bg-espresso text-cream py-20 sm:py-28 px-5 sm:px-10 border-t border-cream/10">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-cream/15">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-2">03 / TECHNICAL STACK</p>
+          <h2 class="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-none">
+            Skills <span class="font-serif italic font-medium lowercase text-burnt">&amp;</span> Expertise
+          </h2>
+        </div>
+        <div class="flex items-center gap-2 flex-wrap" id="skill-tabs" role="group" aria-label="Filter skills by category">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-10" id="skills-grid">
+        <!-- Injected by JS -->
+      </div>
+
+      <div class="mt-8 flex justify-center">
+        <button id="toggle-skills-btn" type="button" class="px-6 py-3 rounded-full border border-burnt text-burnt hover:bg-burnt hover:text-obsidian font-mono text-xs font-bold uppercase tracking-[0.2em] transition cursor-pointer">
+          Unlock All Skills
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 7. ENGINEERING PHILOSOPHY (#philosophy) — WARM CREAM      -->
+  <!-- ========================================================= -->
+  <section id="philosophy" class="bg-cream text-ink py-20 sm:py-28 overflow-hidden border-t border-ink/10">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-10 text-center mb-14">
+      <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-4">04 / ENGINEERING PHILOSOPHY</p>
+      <blockquote class="font-serif italic text-2xl sm:text-4xl md:text-5xl text-ink leading-tight max-w-4xl mx-auto">
+        “The best engineering is clear enough to teach—clean architecture, honest data models, and thoughtful mentorship turn beginners into builders.”
+      </blockquote>
+      <p class="mt-4 text-xs font-mono uppercase tracking-[0.25em] text-ink/60">— KADARI DHAMAN • SOFTWARE &amp; TRAINING APPROACH</p>
+    </div>
+
+    <!-- 3 Infinite Horizontal Marquee Rows -->
+    <div class="space-y-4 border-y border-ink/15 py-6 bg-sand">
+      <div class="marquee-row overflow-hidden">
+        <div class="marquee-track flex items-center gap-6 whitespace-nowrap font-display text-xl sm:text-2xl font-extrabold uppercase tracking-tight text-ink">
+          <span>JAVA 17</span><span class="text-burnt">•</span>
+          <span>SPRING BOOT 3.5</span><span class="text-burnt">•</span>
+          <span>PYTHON</span><span class="text-burnt">•</span>
+          <span>DATA STRUCTURES &amp; ALGORITHMS</span><span class="text-burnt">•</span>
+          <span>OBJECT-ORIENTED PROGRAMMING</span><span class="text-burnt">•</span>
+          <span>SQL &amp; JPA</span><span class="text-burnt">•</span>
+          <span>JAVA 17</span><span class="text-burnt">•</span>
+          <span>SPRING BOOT 3.5</span><span class="text-burnt">•</span>
+          <span>PYTHON</span><span class="text-burnt">•</span>
+          <span>DATA STRUCTURES &amp; ALGORITHMS</span><span class="text-burnt">•</span>
+        </div>
+      </div>
+
+      <div class="marquee-row overflow-hidden">
+        <div class="marquee-track-reverse flex items-center gap-6 whitespace-nowrap font-serif italic text-xl sm:text-2xl text-ink/85">
+          <span>Prompt Engineering</span><span class="text-burnt">✦</span>
+          <span>Gemini API</span><span class="text-burnt">✦</span>
+          <span>RESTful Architecture</span><span class="text-burnt">✦</span>
+          <span>JUnit 5 &amp; MockMvc</span><span class="text-burnt">✦</span>
+          <span>HTML5 &amp; Tailwind CSS</span><span class="text-burnt">✦</span>
+          <span>Git &amp; GitHub</span><span class="text-burnt">✦</span>
+          <span>Prompt Engineering</span><span class="text-burnt">✦</span>
+          <span>Gemini API</span><span class="text-burnt">✦</span>
+          <span>RESTful Architecture</span><span class="text-burnt">✦</span>
+          <span>JUnit 5 &amp; MockMvc</span><span class="text-burnt">✦</span>
+        </div>
+      </div>
+
+      <div class="marquee-row overflow-hidden">
+        <div class="marquee-track flex items-center gap-6 whitespace-nowrap font-mono text-sm sm:text-base font-bold uppercase tracking-[0.2em] text-burnt">
+          <span>AWS ACADEMY</span><span>/</span>
+          <span>ORACLE CLOUD (OCI)</span><span>/</span>
+          <span>H2 SQL DATABASE</span><span>/</span>
+          <span>MAVEN BUILD</span><span>/</span>
+          <span>GITHUB PAGES</span><span>/</span>
+          <span>HACKATHON MENTORSHIP</span><span>/</span>
+          <span>AWS ACADEMY</span><span>/</span>
+          <span>ORACLE CLOUD (OCI)</span><span>/</span>
+          <span>H2 SQL DATABASE</span><span>/</span>
+          <span>MAVEN BUILD</span><span>/</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Impact Metrics -->
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-10 pt-16 grid grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="p-6 rounded-2xl bg-white border border-ink/15">
+        <p class="font-display text-4xl sm:text-5xl font-extrabold text-burnt">100%</p>
+        <p class="text-xs font-mono uppercase tracking-wider text-ink font-bold mt-2">Final-Year SGPA &amp; SSC</p>
+        <p class="text-xs text-ink/70 mt-1">Perfect SGPA in both final-year B.Tech CSE semesters.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-white border border-ink/15">
+        <p class="font-display text-4xl sm:text-5xl font-extrabold text-ink">10+</p>
+        <p class="text-xs font-mono uppercase tracking-wider text-ink font-bold mt-2">Industry Certifications</p>
+        <p class="text-xs text-ink/70 mt-1">AWS Academy, OCI, Python Essentials, Coursera &amp; Corizo.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-white border border-ink/15">
+        <p class="font-display text-4xl sm:text-5xl font-extrabold text-ink">4/4</p>
+        <p class="text-xs font-mono uppercase tracking-wider text-ink font-bold mt-2">JUnit 5 MockMvc Suite</p>
+        <p class="text-xs text-ink/70 mt-1">Automated integration coverage on Tiger Fitness Spring Boot APIs.</p>
+      </div>
+      <div class="p-6 rounded-2xl bg-white border border-ink/15">
+        <p class="font-display text-4xl sm:text-5xl font-extrabold text-burnt">2+</p>
+        <p class="text-xs font-mono uppercase tracking-wider text-ink font-bold mt-2">Campus Leadership Roles</p>
+        <p class="text-xs text-ink/70 mt-1">Space Apps India Hackathon Manager &amp; Under Secretary General.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 8. RÉSUMÉ (#resume) — WARM OBSIDIAN                       -->
+  <!-- ========================================================= -->
+  <section id="resume" class="bg-obsidian text-cream py-20 sm:py-28 px-5 sm:px-10">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pb-10 border-b border-cream/15">
+        <div class="lg:col-span-7">
+          <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-2">05 / RÉSUMÉ</p>
+          <h2 class="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-none">
+            My Full <span class="font-serif italic font-medium lowercase text-burnt">story</span>
+          </h2>
+          <p class="text-sm sm:text-base text-cream/75 mt-4 max-w-2xl">
+            Java Full-Stack &amp; AI Engineering résumé—featuring Spring Boot + H2 SQL architecture, LLM evaluation at Ethara AI, and hackathon leadership.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-3">
+          <a href="./assets/Kadari_Dhaman_Resume.pdf" download="Kadari_Dhaman_Resume.pdf" class="px-5 py-3 rounded-full bg-burnt hover:bg-burnt-light text-obsidian font-mono text-xs font-bold uppercase tracking-[0.18em] transition">
+            Download PDF ↓
+          </a>
+          <a href="./assets/Kadari_Dhaman_Resume.pdf" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full border border-cream/25 hover:border-burnt hover:text-burnt font-mono text-xs font-bold uppercase tracking-[0.18em] transition">
+            Open Tab ↗
+          </a>
+          <button id="toggle-resume-preview-btn" type="button" class="px-5 py-3 rounded-full bg-cream/10 hover:bg-cream/20 border border-cream/20 text-cream font-mono text-xs font-bold uppercase tracking-[0.18em] transition cursor-pointer">
+            Preview Here
+          </button>
+        </div>
+      </div>
+
+      <!-- Inline Resume PDF Preview Container -->
+      <div id="resume-preview-box" class="hidden mt-8 rounded-2xl overflow-hidden border border-burnt/40 bg-espresso p-3">
+        <iframe src="./assets/Kadari_Dhaman_Resume.pdf" title="Kadari Dhaman Resume Preview" class="w-full h-[640px] rounded-xl bg-white"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 9. CONTACT ME (#contact) — WARM CREAM CONTRAST            -->
+  <!-- ========================================================= -->
+  <section id="contact" class="bg-cream text-ink py-20 sm:py-28 px-5 sm:px-10 border-t border-ink/10">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="mb-12">
+        <p class="text-xs font-mono uppercase tracking-[0.3em] text-burnt font-bold mb-3">06 / CONTACT</p>
+        <h2 class="font-display text-5xl sm:text-7xl md:text-8xl font-extrabold uppercase tracking-tight leading-none">
+          CONTACT ME <span class="text-burnt">→</span>
+        </h2>
+      </div>
+
+      <form id="contact-form" class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl">
+        <div>
+          <label for="first-name" class="block text-xs font-mono uppercase tracking-widest text-ink/60 mb-2">First Name *</label>
+          <input id="first-name" type="text" required placeholder="Your first name" class="w-full bg-transparent border-b border-ink/30 focus:border-burnt py-3 text-base text-ink placeholder-ink/40 outline-none transition" />
+        </div>
+        <div>
+          <label for="last-name" class="block text-xs font-mono uppercase tracking-widest text-ink/60 mb-2">Last Name *</label>
+          <input id="last-name" type="text" required placeholder="Your last name" class="w-full bg-transparent border-b border-ink/30 focus:border-burnt py-3 text-base text-ink placeholder-ink/40 outline-none transition" />
+        </div>
+        <div>
+          <label for="email" class="block text-xs font-mono uppercase tracking-widest text-ink/60 mb-2">Email *</label>
+          <input id="email" type="email" required placeholder="you@company.com" class="w-full bg-transparent border-b border-ink/30 focus:border-burnt py-3 text-base text-ink placeholder-ink/40 outline-none transition" />
+        </div>
+        <div>
+          <label for="subject" class="block text-xs font-mono uppercase tracking-widest text-ink/60 mb-2">Subject *</label>
+          <input id="subject" type="text" required placeholder="Full-Stack Engineering / AI Opportunity" class="w-full bg-transparent border-b border-ink/30 focus:border-burnt py-3 text-base text-ink placeholder-ink/40 outline-none transition" />
+        </div>
+        <div class="md:col-span-2">
+          <label for="message" class="block text-xs font-mono uppercase tracking-widest text-ink/60 mb-2">Message *</label>
+          <textarea id="message" rows="3" required placeholder="Tell me about the role, batch, or project..." class="w-full bg-transparent border-b border-ink/30 focus:border-burnt py-3 text-base text-ink placeholder-ink/40 outline-none transition resize-y"></textarea>
+        </div>
+        <div class="md:col-span-2 flex flex-wrap items-center gap-4">
+          <button type="submit" class="px-7 py-3.5 rounded-full bg-ink hover:bg-burnt text-cream hover:text-obsidian font-mono text-xs font-bold uppercase tracking-[0.2em] transition cursor-pointer">
+            Send Message →
+          </button>
+          <span id="contact-feedback" class="text-xs font-mono font-semibold text-burnt"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 10. EDITORIAL FOOTER (WARM OBSIDIAN)                      -->
+  <!-- ========================================================= -->
+  <footer class="bg-obsidian text-cream pt-16 pb-8 px-5 sm:px-10 border-t border-cream/10 overflow-hidden">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-12 border-b border-cream/15 text-xs font-mono">
+        <div>
+          <p class="text-burnt uppercase tracking-[0.25em] mb-3">Identification</p>
+          <p class="text-cream font-semibold">Kadari Dhaman</p>
+          <p class="text-cream/60 mt-1">Warangal, Telangana • +91-9014324668</p>
+          <p class="text-cream/60 mt-1">kadaridhaman22@gmail.com</p>
+        </div>
+
+        <div>
+          <p class="text-burnt uppercase tracking-[0.25em] mb-3">Channels</p>
+          <ul class="space-y-2 text-cream/80">
+            <li><a href="mailto:kadaridhaman22@gmail.com" class="hover:text-burnt transition">Email ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/kadari-dhaman-7b7878313/" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">LinkedIn ↗</a></li>
+            <li><a href="https://github.com/kadaridhaman22" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">GitHub ↗</a></li>
+            <li><a href="https://www.credly.com/users/kadari-dhaman" target="_blank" rel="noopener noreferrer" class="hover:text-burnt transition">Credly ↗</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-burnt uppercase tracking-[0.25em] mb-3">Colophon</p>
+          <p class="text-cream/70">Warm Obsidian • Burnt Orange • Cream Editorial System</p>
+          <p class="text-cream/50 mt-1">Built with HTML5, Tailwind CSS &amp; Vanilla ES6 • © 2026</p>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center">
+        <p class="font-display font-extrabold uppercase tracking-tighter text-[14vw] leading-none text-cream/95 select-none">
+          DHAMAN<span class="text-burnt">®</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- CASE STUDY MODAL                                          -->
+  <!-- ========================================================= -->
+  <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/85 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="case-title">
+    <div class="bg-espresso border border-burnt/40 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 text-cream shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-cream/15">
+        <div>
+          <span id="case-index" class="font-mono text-xs text-burnt font-bold uppercase tracking-widest">CASE STUDY 001</span>
+          <h3 id="case-title" class="font-display text-2xl sm:text-3xl font-extrabold mt-1">Project Title</h3>
+          <p id="case-stack" class="font-mono text-xs text-cream/60 mt-1"></p>
+        </div>
+        <button id="case-close-btn" type="button" aria-label="Close case study" class="w-9 h-9 rounded-full border border-cream/25 hover:border-burnt hover:text-burnt flex items-center justify-center shrink-0 cursor-pointer">✕</button>
+      </div>
+
+      <div class="space-y-4 py-5 text-sm text-cream/85 leading-relaxed" id="case-body"></div>
+
+      <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-cream/15" id="case-links"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

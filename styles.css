@@ -1,0 +1,112 @@
+:root {
+  --obsidian: #0c0b0a;
+  --espresso: #151311;
+  --cream: #f5f0e8;
+  --sand: #eae2d3;
+  --ink: #11100e;
+  --burnt: #ea580c;
+  --burnt-light: #f97316;
+}
+
+.bg-obsidian { background-color: var(--obsidian); }
+.bg-espresso { background-color: var(--espresso); }
+.bg-cream { background-color: var(--cream); }
+.bg-sand { background-color: var(--sand); }
+.bg-ink { background-color: var(--ink); }
+.bg-burnt { background-color: var(--burnt); }
+.hover\:bg-burnt:hover { background-color: var(--burnt); }
+.hover\:bg-burnt-light:hover { background-color: var(--burnt-light); }
+
+.text-obsidian { color: var(--obsidian); }
+.text-cream { color: var(--cream); }
+.text-ink { color: var(--ink); }
+.text-burnt { color: var(--burnt); }
+.hover\:text-burnt:hover { color: var(--burnt); }
+
+.border-burnt { border-color: var(--burnt); }
+.hover\:border-burnt:hover { border-color: var(--burnt); }
+.focus\:border-burnt:focus { border-color: var(--burnt); }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-display {
+  font-family: 'Syne', 'Inter', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.vertical-rl {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Custom editorial scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--obsidian);
+}
+::-webkit-scrollbar-thumb {
+  background: #332e2a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burnt);
+}
+
+/* Rotating circular CTA badge */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spin-slow {
+  animation: spinSlow 16s linear infinite;
+}
+
+/* Infinite marquee tracks */
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marqueeScrollReverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.marquee-track {
+  display: inline-flex;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.marquee-track-reverse {
+  display: inline-flex;
+  animation: marqueeScrollReverse 32s linear infinite;
+}
+
+.marquee-row:hover .marquee-track,
+.marquee-row:hover .marquee-track-reverse {
+  animation-play-state: paused;
+}
+
+/* Warm Burnt-Orange Editorial Project Card Border */
+.project-card-frame {
+  background: linear-gradient(135deg, rgba(234, 88, 12, 0.55), rgba(245, 240, 232, 0.14), rgba(249, 115, 22, 0.35));
+  padding: 1px;
+  border-radius: 1.5rem;
+}
+
+.project-card-inner {
+  background: linear-gradient(180deg, #161412 0%, #0e0d0b 100%);
+  border-radius: calc(1.5rem - 1px);
+}
